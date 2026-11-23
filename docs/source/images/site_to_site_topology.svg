@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 300" width="860" height="300" font-family="Helvetica, Arial, sans-serif" font-size="13">
+  <title>Site-to-site IPsec topology: LAN A, GW-A, internet tunnel, GW-B, LAN B</title>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#5f4bb0"/>
+    </marker>
+  </defs>
+
+  <!-- LAN A -->
+  <rect x="20" y="70" width="170" height="130" rx="8" fill="#f1edfc" stroke="#5f4bb0" stroke-width="1.5"/>
+  <text x="105" y="95" text-anchor="middle" font-weight="bold" fill="#1a1d28">LAN A</text>
+  <text x="105" y="115" text-anchor="middle" fill="#1a1d28" font-family="Menlo, Consolas, monospace">10.1.1.0/24</text>
+  <rect x="50" y="135" width="34" height="24" rx="3" fill="#ffffff" stroke="#5f4bb0"/>
+  <rect x="88" y="135" width="34" height="24" rx="3" fill="#ffffff" stroke="#5f4bb0"/>
+  <rect x="126" y="135" width="34" height="24" rx="3" fill="#ffffff" stroke="#5f4bb0"/>
+  <text x="105" y="185" text-anchor="middle" fill="#5f6373" font-size="11">hosts</text>
+
+  <!-- GW-A -->
+  <rect x="225" y="85" width="120" height="100" rx="8" fill="#5022d9" stroke="#3a17a8" stroke-width="1.5"/>
+  <text x="285" y="112" text-anchor="middle" font-weight="bold" fill="#ffffff">GW-A</text>
+  <text x="285" y="132" text-anchor="middle" fill="#e6dcff" font-size="11">eShield-Q Gateway</text>
+  <text x="285" y="158" text-anchor="middle" fill="#ffffff" font-size="11">WAN</text>
+  <text x="285" y="173" text-anchor="middle" fill="#ffffff" font-family="Menlo, Consolas, monospace" font-size="11">198.51.100.10</text>
+  <text x="232" y="79" fill="#5f6373" font-size="11">LAN</text>
+  <text x="325" y="79" fill="#5f6373" font-size="11">WAN</text>
+  <text x="285" y="205" text-anchor="middle" fill="#5f6373" font-size="11">MGMT: HTTPS / SSH</text>
+
+  <!-- LAN A to GW-A -->
+  <line x1="190" y1="135" x2="225" y2="135" stroke="#5f4bb0" stroke-width="2"/>
+
+  <!-- Internet cloud -->
+  <ellipse cx="430" cy="135" rx="70" ry="42" fill="#f6f7f9" stroke="#7a8797" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="430" y="131" text-anchor="middle" fill="#5f6373">Internet</text>
+  <text x="430" y="148" text-anchor="middle" fill="#7a8797" font-size="10">UDP 500 / 4500, ESP</text>
+
+  <!-- Tunnel -->
+  <line x1="345" y1="135" x2="515" y2="135" stroke="#5022d9" stroke-width="10" stroke-opacity="0.25"/>
+  <line x1="345" y1="135" x2="515" y2="135" stroke="#5022d9" stroke-width="2" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+  <text x="430" y="52" text-anchor="middle" font-weight="bold" fill="#5022d9">IPsec tunnel</text>
+  <text x="430" y="69" text-anchor="middle" fill="#1a1d28" font-size="11">IKEv2, certificates, AES-256-GCM, ECP-384 + ML-KEM-768</text>
+  <text x="430" y="235" text-anchor="middle" fill="#1a1d28" font-size="11">Child SA: 10.1.1.0/24  &#8596;  10.2.2.0/24</text>
+
+  <!-- GW-B -->
+  <rect x="515" y="85" width="120" height="100" rx="8" fill="#5022d9" stroke="#3a17a8" stroke-width="1.5"/>
+  <text x="575" y="112" text-anchor="middle" font-weight="bold" fill="#ffffff">GW-B</text>
+  <text x="575" y="132" text-anchor="middle" fill="#e6dcff" font-size="11">eShield-Q Gateway</text>
+  <text x="575" y="158" text-anchor="middle" fill="#ffffff" font-size="11">WAN</text>
+  <text x="575" y="173" text-anchor="middle" fill="#ffffff" font-family="Menlo, Consolas, monospace" font-size="11">203.0.113.20</text>
+  <text x="519" y="79" fill="#5f6373" font-size="11">WAN</text>
+  <text x="604" y="79" fill="#5f6373" font-size="11">LAN</text>
+  <text x="575" y="205" text-anchor="middle" fill="#5f6373" font-size="11">MGMT: HTTPS / SSH</text>
+
+  <!-- GW-B to LAN B -->
+  <line x1="635" y1="135" x2="670" y2="135" stroke="#5f4bb0" stroke-width="2"/>
+
+  <!-- LAN B -->
+  <rect x="670" y="70" width="170" height="130" rx="8" fill="#f1edfc" stroke="#5f4bb0" stroke-width="1.5"/>
+  <text x="755" y="95" text-anchor="middle" font-weight="bold" fill="#1a1d28">LAN B</text>
+  <text x="755" y="115" text-anchor="middle" fill="#1a1d28" font-family="Menlo, Consolas, monospace">10.2.2.0/24</text>
+  <rect x="700" y="135" width="34" height="24" rx="3" fill="#ffffff" stroke="#5f4bb0"/>
+  <rect x="738" y="135" width="34" height="24" rx="3" fill="#ffffff" stroke="#5f4bb0"/>
+  <rect x="776" y="135" width="34" height="24" rx="3" fill="#ffffff" stroke="#5f4bb0"/>
+  <text x="755" y="185" text-anchor="middle" fill="#5f6373" font-size="11">hosts</text>
+
+  <!-- Footer -->
+  <text x="430" y="275" text-anchor="middle" fill="#5f6373" font-size="11">Both gateways trust the same CA. Each LAN routes the far LAN through its gateway.</text>
+</svg>
