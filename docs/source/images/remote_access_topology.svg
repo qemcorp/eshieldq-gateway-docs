@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 330" width="860" height="330" font-family="Helvetica, Arial, sans-serif" font-size="13">
+  <title>Remote-access VPN topology: road-warrior clients, internet, eShield-Q Gateway, protected LAN and authentication backends</title>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#5f4bb0"/>
+    </marker>
+  </defs>
+
+  <!-- Clients -->
+  <text x="95" y="48" text-anchor="middle" font-weight="bold" fill="#1a1d28">Remote users</text>
+  <text x="95" y="64" text-anchor="middle" fill="#5f6373" font-size="11">Windows, macOS, iOS,</text>
+  <text x="95" y="78" text-anchor="middle" fill="#5f6373" font-size="11">strongSwan, FortiClient</text>
+
+  <!-- laptop -->
+  <rect x="55" y="96" width="80" height="48" rx="5" fill="#ffffff" stroke="#5f4bb0" stroke-width="1.5"/>
+  <rect x="45" y="144" width="100" height="7" rx="2" fill="#5f4bb0"/>
+  <text x="95" y="122" text-anchor="middle" fill="#1a1d28" font-size="11">laptop</text>
+  <!-- phone -->
+  <rect x="75" y="165" width="40" height="66" rx="6" fill="#ffffff" stroke="#5f4bb0" stroke-width="1.5"/>
+  <rect x="82" y="174" width="26" height="42" rx="1" fill="#f1edfc"/>
+  <text x="95" y="252" text-anchor="middle" fill="#1a1d28" font-size="11">phone</text>
+  <text x="95" y="285" text-anchor="middle" fill="#5f6373" font-size="11">virtual IP from</text>
+  <text x="95" y="300" text-anchor="middle" fill="#1a1d28" font-family="Menlo, Consolas, monospace" font-size="11">10.66.0.0/24</text>
+
+  <!-- Client links to the cloud -->
+  <line x1="145" y1="120" x2="240" y2="150" stroke="#5f4bb0" stroke-width="2"/>
+  <line x1="120" y1="198" x2="240" y2="170" stroke="#5f4bb0" stroke-width="2"/>
+
+  <!-- Internet cloud -->
+  <ellipse cx="300" cy="160" rx="62" ry="40" fill="#f6f7f9" stroke="#7a8797" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="300" y="156" text-anchor="middle" fill="#5f6373">Internet</text>
+  <text x="300" y="173" text-anchor="middle" fill="#7a8797" font-size="10">UDP 500 / 4500, ESP</text>
+
+  <!-- Tunnels (per-client Child SAs) -->
+  <line x1="362" y1="150" x2="440" y2="150" stroke="#5022d9" stroke-width="10" stroke-opacity="0.25"/>
+  <line x1="362" y1="150" x2="440" y2="150" stroke="#5022d9" stroke-width="2" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+  <line x1="362" y1="170" x2="440" y2="170" stroke="#5022d9" stroke-width="10" stroke-opacity="0.25"/>
+  <line x1="362" y1="170" x2="440" y2="170" stroke="#5022d9" stroke-width="2" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+  <text x="401" y="48" text-anchor="middle" font-weight="bold" fill="#5022d9">IKEv2 dial-in</text>
+  <text x="401" y="65" text-anchor="middle" fill="#1a1d28" font-size="11">one Child SA per client</text>
+  <text x="401" y="80" text-anchor="middle" fill="#1a1d28" font-size="11">EAP user auth, AES-256-GCM, ML-KEM-768</text>
+
+  <!-- Gateway -->
+  <rect x="440" y="110" width="180" height="100" rx="8" fill="#5022d9" stroke="#3a17a8" stroke-width="1.5"/>
+  <text x="530" y="137" text-anchor="middle" font-weight="bold" fill="#ffffff">eShield-Q Gateway</text>
+  <text x="530" y="157" text-anchor="middle" fill="#e6dcff" font-size="11">remote-access responder</text>
+  <text x="530" y="181" text-anchor="middle" fill="#ffffff" font-size="11">WAN listens as %any</text>
+  <text x="530" y="197" text-anchor="middle" fill="#ffffff" font-size="11">pushes DNS + split routes</text>
+  <text x="447" y="104" fill="#5f6373" font-size="11">WAN</text>
+  <text x="592" y="104" fill="#5f6373" font-size="11">LAN</text>
+  <text x="530" y="228" text-anchor="middle" fill="#5f6373" font-size="11">MGMT: HTTPS / SSH</text>
+
+  <!-- Gateway to LAN -->
+  <line x1="620" y1="140" x2="660" y2="140" stroke="#5f4bb0" stroke-width="2"/>
+
+  <!-- Protected LAN -->
+  <rect x="660" y="70" width="180" height="120" rx="8" fill="#f1edfc" stroke="#5f4bb0" stroke-width="1.5"/>
+  <text x="750" y="95" text-anchor="middle" font-weight="bold" fill="#1a1d28">Protected LAN</text>
+  <text x="750" y="115" text-anchor="middle" fill="#1a1d28" font-family="Menlo, Consolas, monospace">10.1.1.0/24</text>
+  <rect x="695" y="135" width="34" height="24" rx="3" fill="#ffffff" stroke="#5f4bb0"/>
+  <rect x="733" y="135" width="34" height="24" rx="3" fill="#ffffff" stroke="#5f4bb0"/>
+  <rect x="771" y="135" width="34" height="24" rx="3" fill="#ffffff" stroke="#5f4bb0"/>
+  <text x="750" y="178" text-anchor="middle" fill="#5f6373" font-size="11">apps and services</text>
+
+  <!-- Gateway to auth backends -->
+  <line x1="620" y1="195" x2="660" y2="240" stroke="#5f4bb0" stroke-width="1.5" stroke-dasharray="4 3"/>
+
+  <!-- Authentication backends -->
+  <rect x="660" y="215" width="180" height="90" rx="8" fill="#ffffff" stroke="#5f4bb0" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="750" y="238" text-anchor="middle" font-weight="bold" fill="#1a1d28" font-size="12">User authentication</text>
+  <text x="750" y="257" text-anchor="middle" fill="#1a1d28" font-size="11">local users (on the gateway)</text>
+  <text x="750" y="273" text-anchor="middle" fill="#1a1d28" font-size="11">RADIUS, with MFA</text>
+  <text x="750" y="289" text-anchor="middle" fill="#1a1d28" font-size="11">LDAP / Active Directory</text>
+</svg>
