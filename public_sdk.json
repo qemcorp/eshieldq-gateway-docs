@@ -1,0 +1,495 @@
+{
+  "_comment": "Provenance and delta declaration for this published tree. `verified_id` is the sha256 of the release asset, or the tag's commit OID for a git-tag artifact, as verified against the publisher's SHA256SUMS and against the recorded first-observation digest. `files` declares what was published unchanged, what was stripped, and what was generated. Nothing here is hand-written.",
+  "artifact": "eshieldq-gateway-docs",
+  "shape": "git-tag",
+  "version": "4.0.89",
+  "release_tag": "docs/eshieldq-gateway-docs/v4.0.89",
+  "verified_id": "8508d4f0c3d05179c96a7d3d4a9a3a2cc6aea7a2",
+  "public_repo": "qemcorp/eshieldq-gateway-docs",
+  "staged_utc": "2026-12-08T15:47:15Z",
+  "source_files": [
+    ".readthedocs.yaml",
+    "LICENSE.md",
+    "docs/Makefile",
+    "docs/README.md",
+    "docs/check_cert_examples.sh",
+    "docs/check_user_facing_terms.sh",
+    "docs/make.bat",
+    "docs/mk_docs_pkg.sh",
+    "docs/requirements-package.lock.txt",
+    "docs/requirements-package.txt",
+    "docs/requirements.txt",
+    "docs/serve_docs.sh",
+    "docs/source/_version.py",
+    "docs/source/access_control_lists.rst",
+    "docs/source/api.rst",
+    "docs/source/authentication_profiles.rst",
+    "docs/source/aws.rst",
+    "docs/source/azure.rst",
+    "docs/source/certificates.rst",
+    "docs/source/common_operations.rst",
+    "docs/source/conf.py",
+    "docs/source/device_license.rst",
+    "docs/source/directory_auth.rst",
+    "docs/source/eula.rst",
+    "docs/source/examples/make_csr.sh",
+    "docs/source/examples/sign_csr.sh",
+    "docs/source/faq.rst",
+    "docs/source/getting_started.rst",
+    "docs/source/google.rst",
+    "docs/source/images/AWS_Cloud_Network.png",
+    "docs/source/images/Google_Cloud_Network.png",
+    "docs/source/images/UI/ACL_MacIP_Rules.png",
+    "docs/source/images/UI/ACL_Rule_Create.png",
+    "docs/source/images/UI/ACL_Rule_list.png",
+    "docs/source/images/UI/ACL_stats.png",
+    "docs/source/images/UI/Certificate_Details.png",
+    "docs/source/images/UI/Certificate_Import.png",
+    "docs/source/images/UI/Certificate_Keys.png",
+    "docs/source/images/UI/Certificates.png",
+    "docs/source/images/UI/Certificates_Signing_Request.png",
+    "docs/source/images/UI/Certificates_Signing_Request_Upload.png",
+    "docs/source/images/UI/Dashboard_1.png",
+    "docs/source/images/UI/Device_License.png",
+    "docs/source/images/UI/Entropy_Service.png",
+    "docs/source/images/UI/IPsec_Activate_Conn_Menu.png",
+    "docs/source/images/UI/IPsec_Activate_SA_Menu.png",
+    "docs/source/images/UI/IPsec_Active_Sessions.png",
+    "docs/source/images/UI/Initial_User_Create_v2.png",
+    "docs/source/images/UI/Network_Change_Interface.png",
+    "docs/source/images/UI/Network_FIB.png",
+    "docs/source/images/UI/Network_Interface_Assign_Roles.png",
+    "docs/source/images/UI/Network_Interfaces.png",
+    "docs/source/images/UI/Network_Route_Edit.png",
+    "docs/source/images/UI/Network_Routes.png",
+    "docs/source/images/UI/Post_Quantum_IPsec_Options.png",
+    "docs/source/images/UI/RemoteAccess_Active_Sessions.png",
+    "docs/source/images/UI/RemoteAccess_Auth_Profile_Create.png",
+    "docs/source/images/UI/RemoteAccess_Auth_Profiles.png",
+    "docs/source/images/UI/RemoteAccess_Connection_Create.png",
+    "docs/source/images/UI/RemoteAccess_Connection_Pools.png",
+    "docs/source/images/UI/RemoteAccess_Directory_Configure.png",
+    "docs/source/images/UI/RemoteAccess_Directory_Diagnostics.png",
+    "docs/source/images/UI/RemoteAccess_Directory_Groups.png",
+    "docs/source/images/UI/RemoteAccess_Directory_Summary.png",
+    "docs/source/images/UI/RemoteAccess_Local_Users.png",
+    "docs/source/images/UI/RemoteAccess_Pool_Create.png",
+    "docs/source/images/UI/RemoteAccess_RADIUS_Servers.png",
+    "docs/source/images/UI/RemoteAccess_Saved_Connections.png",
+    "docs/source/images/UI/Shared_Secret_PPK.png",
+    "docs/source/images/UI/Stats_Crypto.png",
+    "docs/source/images/UI/Stats_Errors.png",
+    "docs/source/images/UI/Stats_HW.png",
+    "docs/source/images/UI/Stats_IPsec.png",
+    "docs/source/images/UI/Stats_IPsec_History.png",
+    "docs/source/images/UI/Stats_Iface.png",
+    "docs/source/images/UI/Stats_Runtime.png",
+    "docs/source/images/UI/System_Admin_DNS.png",
+    "docs/source/images/UI/System_Admin_Logs.png",
+    "docs/source/images/UI/System_Admin_Status.png",
+    "docs/source/images/UI/System_Admin_Syslog.png",
+    "docs/source/images/UI/System_Admin_Update.png",
+    "docs/source/images/UI/System_Admin_Users.png",
+    "docs/source/images/UI/System_Health.png",
+    "docs/source/images/UI/System_Hostname.png",
+    "docs/source/images/UI/System_Reboot.png",
+    "docs/source/images/UI/System_Report.png",
+    "docs/source/images/UI/System_Roles.png",
+    "docs/source/images/UI/System_Security.png",
+    "docs/source/images/UI/System_TLS.png",
+    "docs/source/images/UI/User_Settings_Appearance.png",
+    "docs/source/images/UI/User_Settings_Delete.png",
+    "docs/source/images/UI/User_Settings_OTP.png",
+    "docs/source/images/UI/User_Settings_Profile.png",
+    "docs/source/images/UI/rest_api_docs.png",
+    "docs/source/images/azure-vm-setup.png",
+    "docs/source/images/azure-vnet.png",
+    "docs/source/images/cli-otp-qrcode.png",
+    "docs/source/images/gateway-overview.png",
+    "docs/source/images/mutual_tls_error.png",
+    "docs/source/images/remote_access_topology.svg",
+    "docs/source/images/site_to_site_topology.svg",
+    "docs/source/index.rst",
+    "docs/source/ipsec.rst",
+    "docs/source/license.rst",
+    "docs/source/licenses.txt",
+    "docs/source/network.rst",
+    "docs/source/openapi.json",
+    "docs/source/overview.rst",
+    "docs/source/quick_start.rst",
+    "docs/source/release_notes.rst",
+    "docs/source/remote_access.rst",
+    "docs/source/remote_access_clients.rst",
+    "docs/source/security_architecture.rst",
+    "docs/source/security_config.rst",
+    "docs/source/site_to_site.rst",
+    "docs/source/statistics.rst",
+    "docs/source/system_monitor.rst",
+    "docs/source/troubleshooting.rst",
+    "docs/source/ui_licenses.txt",
+    "docs/source/updates.rst",
+    "docs/source/user_management.rst",
+    "docs/trim_assets.py"
+  ],
+  "files": {
+    "VERBATIM": {
+      ".readthedocs.yaml": {
+        "sha256": "41ae557950248c03ba27f7a24cbe36a6e505b601bc0811a5485fd1815926277e"
+      },
+      "LICENSE.md": {
+        "sha256": "953e6299c0c7618b9d2e2b4e35343bf6feb5170ccf5cff96267839195120f1c6"
+      },
+      "docs/Makefile": {
+        "sha256": "e33bf74d59130029ba24168a813112dd923d7044d780ce942db6645d93f56acf"
+      },
+      "docs/make.bat": {
+        "sha256": "e7302d938728984369c2a45c22e67016c7472a1d46ebd4fee145261aa4bb7e9d"
+      },
+      "docs/requirements.txt": {
+        "sha256": "3df22e2362c85d7d2e75d82a48b9b18f37d4242e128caa5b1f0edb602c4ddde8"
+      },
+      "docs/source/_version.py": {
+        "sha256": "d6b00de418e176810a4032352e1d2f4da3936ef1382b55d109f27fb32f5487ad"
+      },
+      "docs/source/access_control_lists.rst": {
+        "sha256": "13df73d54b92487c16bca0a715a62173bceab6b14e3223c0ff4ab62715eada01"
+      },
+      "docs/source/api.rst": {
+        "sha256": "62ce8b8ee1f0275c56a80c6f789f25be04147e5901740a73b85ababee2550add"
+      },
+      "docs/source/authentication_profiles.rst": {
+        "sha256": "82c8ff3712163a4e57200b2616696cd766a0f429f2bd50ccb5c6812ef95af520"
+      },
+      "docs/source/aws.rst": {
+        "sha256": "4cc54fed7167b5b21bd8122532a108f44ae30e2d4ee869143a300ed5ccba90b9"
+      },
+      "docs/source/azure.rst": {
+        "sha256": "c212dd69a1b1961433340ece9d77d9871fbb83eee9849231c7306ab254ba582b"
+      },
+      "docs/source/certificates.rst": {
+        "sha256": "e406d751f500f799aad58db071a38ece81c5d4dbf5d625826a0ceb26c5d8eb9e"
+      },
+      "docs/source/common_operations.rst": {
+        "sha256": "da44423ebbf287578b3e46ca034d7bde41b76bb11cf3efb126b283492ab1e60d"
+      },
+      "docs/source/conf.py": {
+        "sha256": "2276539e6e80e2d1f4f5867e258e3e1f0eacd37c6e0534f66cf92c62e22a35b2"
+      },
+      "docs/source/device_license.rst": {
+        "sha256": "8f1ea81fbfca8048713075f14e9dcbfd1fae2a757d7a5522b84b355051a1cc54"
+      },
+      "docs/source/directory_auth.rst": {
+        "sha256": "f73fa72b62e0d2a9f4966c4cc89c5c6bc7fd9868e94516eac3bfad87e8ca80c8"
+      },
+      "docs/source/eula.rst": {
+        "sha256": "63297e0114f6cc3c97694e4b6c5e63d5c01479299ba4d03dc88fe8d864da9602"
+      },
+      "docs/source/examples/make_csr.sh": {
+        "sha256": "a69f934ccd34bdae48b4ce68871e97f297fed8a4f5abb158cf1543e5f9222c33"
+      },
+      "docs/source/examples/sign_csr.sh": {
+        "sha256": "3b8136d4ea1496e2744749b96888c17ebf315a3f2aa6995262b1ac947d002692"
+      },
+      "docs/source/faq.rst": {
+        "sha256": "fa075c18385b44b8d6b7bd42c8759d2b6efbfd248b05d6e593d33eed20103e76"
+      },
+      "docs/source/getting_started.rst": {
+        "sha256": "6597686c7a6986444cb56b0377d3de8e0cc0aa2aa67880a901da43ef905f0c99"
+      },
+      "docs/source/google.rst": {
+        "sha256": "a742b416f0a209d6ad418c9e165d9f05adb24fce7983c3344cf5d29f9104c655"
+      },
+      "docs/source/images/AWS_Cloud_Network.png": {
+        "sha256": "c2a2f6a248ffa80b8c9011e4f2ef0d4e52d6a574fed11a47448536e172a6d3c9"
+      },
+      "docs/source/images/Google_Cloud_Network.png": {
+        "sha256": "f4a784212f684a15d137df24e407a38632e407c8779cdee6faf93eb77782263e"
+      },
+      "docs/source/images/UI/ACL_MacIP_Rules.png": {
+        "sha256": "d2fa0ece671bd0d41bb4f183d6b92c87a61c273233f4a11348736a2f53a89a9b"
+      },
+      "docs/source/images/UI/ACL_Rule_Create.png": {
+        "sha256": "7c13929ed3911d7ab53a418e40c048bdd069f96c1699a036a0210e1a56c2301f"
+      },
+      "docs/source/images/UI/ACL_Rule_list.png": {
+        "sha256": "bcbd406c39ea48fda9db06d2644d885a85bb969f3b7fb7f1df5ca89fa745dddb"
+      },
+      "docs/source/images/UI/ACL_stats.png": {
+        "sha256": "98b198acbf5952bc06756030967d5467885a65b6d783b39dc3ef2d7b6fb7867b"
+      },
+      "docs/source/images/UI/Certificate_Details.png": {
+        "sha256": "bfd4122f34f243010f997863ed055a7d074c0e4698b48bfbf709ea33b3a65205"
+      },
+      "docs/source/images/UI/Certificate_Import.png": {
+        "sha256": "feeefd42c488178a9d026666d0b24fe81fab7fc0f95314118de8c80db1cbd986"
+      },
+      "docs/source/images/UI/Certificate_Keys.png": {
+        "sha256": "ee51c5697f21c3ec4a38d45c919a5de7e3d9dc648c1fd1f468d2992ad03b908f"
+      },
+      "docs/source/images/UI/Certificates.png": {
+        "sha256": "ba7b120d069056a9092b8b9bf3994ffe4315b457948c71e35847f6f39b01dab7"
+      },
+      "docs/source/images/UI/Certificates_Signing_Request.png": {
+        "sha256": "12601e6c3f4212ddd0a02abc48cea6b21ed513a2aca2d750b233e38159aee92c"
+      },
+      "docs/source/images/UI/Certificates_Signing_Request_Upload.png": {
+        "sha256": "73e48303a19b40bcac8171fc29b01e5c42c9b3d57fc66d63809c5c422716f990"
+      },
+      "docs/source/images/UI/Dashboard_1.png": {
+        "sha256": "5c9bec5fa1f04bc8745b19d47dcc0cb840a0519291ec985b4121ae41dd488ea7"
+      },
+      "docs/source/images/UI/Device_License.png": {
+        "sha256": "c63cba13adcbc28a23a15f2ee627d419318187850df8d4d22fd84103385df75a"
+      },
+      "docs/source/images/UI/Entropy_Service.png": {
+        "sha256": "7a3bf1070622482bb9234193a9ad39c27341167ea8f1eb8123ee496c1688c0c4"
+      },
+      "docs/source/images/UI/IPsec_Activate_Conn_Menu.png": {
+        "sha256": "1b3101d93d95b5b5199a770d47a7dde09d937ff50861618d7ef530d6dafd2ba8"
+      },
+      "docs/source/images/UI/IPsec_Activate_SA_Menu.png": {
+        "sha256": "51ddd519fbd7762a18815237565380bafcf7474b961293caf2aa8ee03feebd92"
+      },
+      "docs/source/images/UI/IPsec_Active_Sessions.png": {
+        "sha256": "51ddd519fbd7762a18815237565380bafcf7474b961293caf2aa8ee03feebd92"
+      },
+      "docs/source/images/UI/Initial_User_Create_v2.png": {
+        "sha256": "045f268fd966e4ee6ae7becb7b546f5809c4a5a6bb8c08cc4adfa18b75373746"
+      },
+      "docs/source/images/UI/Network_Change_Interface.png": {
+        "sha256": "f3341ab196458a4c8675241205d9e196a9c542f06fe54c3ae8be4e93680c630b"
+      },
+      "docs/source/images/UI/Network_FIB.png": {
+        "sha256": "95144a99ab23b987e1cef0d117e465f4f39202e150737023a093f1db62c5b557"
+      },
+      "docs/source/images/UI/Network_Interface_Assign_Roles.png": {
+        "sha256": "00c2e40fd85b0fd065d102b6234c749d070d5c733b769038bf8411c50db3721d"
+      },
+      "docs/source/images/UI/Network_Interfaces.png": {
+        "sha256": "599cacaa7eaac2c6595161337072739c876a9cb32ceb02229513d9103cda39e1"
+      },
+      "docs/source/images/UI/Network_Route_Edit.png": {
+        "sha256": "37a9d90bae12aca0e38ae74801b65e256dad4f42f085c710d2f5f741636d5cc6"
+      },
+      "docs/source/images/UI/Network_Routes.png": {
+        "sha256": "5ad4b7f5700e3c683e94940f719e7a45747dcf5a9659a2c70250976203a3417b"
+      },
+      "docs/source/images/UI/Post_Quantum_IPsec_Options.png": {
+        "sha256": "44d3ea52dc2ac75d322f3eff670a281bd1b4317def7a5fb56f5674a92075d1d7"
+      },
+      "docs/source/images/UI/RemoteAccess_Active_Sessions.png": {
+        "sha256": "51ddd519fbd7762a18815237565380bafcf7474b961293caf2aa8ee03feebd92"
+      },
+      "docs/source/images/UI/RemoteAccess_Auth_Profile_Create.png": {
+        "sha256": "5778d9151de7b27df5a4615471b2b7fdd135e8b96eaae4cb69fc903a8809a221"
+      },
+      "docs/source/images/UI/RemoteAccess_Auth_Profiles.png": {
+        "sha256": "f2892ba63203c9ea7fe6c291c83ae9bbae9eedb8929d41fd1da6ed67345a5768"
+      },
+      "docs/source/images/UI/RemoteAccess_Connection_Create.png": {
+        "sha256": "8a7d3322040c8cbdfdeedaa864abbee0f0908fb283a71d9a2fa362ba11cd3daf"
+      },
+      "docs/source/images/UI/RemoteAccess_Connection_Pools.png": {
+        "sha256": "44d3ea52dc2ac75d322f3eff670a281bd1b4317def7a5fb56f5674a92075d1d7"
+      },
+      "docs/source/images/UI/RemoteAccess_Directory_Configure.png": {
+        "sha256": "9aab09265f6010e26e08139ce15b793791dbf4fd6cd6269b74a3f3fabaaa5641"
+      },
+      "docs/source/images/UI/RemoteAccess_Directory_Diagnostics.png": {
+        "sha256": "d37faf0a0c4b53fcb847a500c4f3b2f74fa0c303c8a3f97d36dc091a9ecd7fb9"
+      },
+      "docs/source/images/UI/RemoteAccess_Directory_Groups.png": {
+        "sha256": "1b4d9fb361fa0076676d99faec83cb9951885a3aa05c5f884282cfbf130cb8a3"
+      },
+      "docs/source/images/UI/RemoteAccess_Directory_Summary.png": {
+        "sha256": "3495e7c664572cd33e5688db9d2eb85d8505d2d15d314be16ba8ec9a7c532f5e"
+      },
+      "docs/source/images/UI/RemoteAccess_Local_Users.png": {
+        "sha256": "1412dc704b5fbd95cc60eadd5b01511dbbd475305f2b3ec52b30f5cc6077dab4"
+      },
+      "docs/source/images/UI/RemoteAccess_Pool_Create.png": {
+        "sha256": "2b7b65d5e7534c1996de6aba5a02576db6bca59a634c461c2a90009624eca66b"
+      },
+      "docs/source/images/UI/RemoteAccess_RADIUS_Servers.png": {
+        "sha256": "47a70844234f5e1415ff2b4ae46b6f9efc300d26f069daf0139abe1929a0b771"
+      },
+      "docs/source/images/UI/RemoteAccess_Saved_Connections.png": {
+        "sha256": "1b3101d93d95b5b5199a770d47a7dde09d937ff50861618d7ef530d6dafd2ba8"
+      },
+      "docs/source/images/UI/Shared_Secret_PPK.png": {
+        "sha256": "8cf2f73f7c7d5f87185085b0c628a80c3872eeac4735e0768595e878bc34cd06"
+      },
+      "docs/source/images/UI/Stats_Crypto.png": {
+        "sha256": "c80f521e90bdf808ac1e43fb646e4a0524b6160cd2f818c44ee80fdc728ab403"
+      },
+      "docs/source/images/UI/Stats_Errors.png": {
+        "sha256": "a4bb3e44057a2f368eb212d588846ed19cd0144885e6a6ef014ceb0793b82c38"
+      },
+      "docs/source/images/UI/Stats_HW.png": {
+        "sha256": "bcc50b19c7bdea620c1964f22d8f44b5f4311645958f2c1673591fc15eb45d84"
+      },
+      "docs/source/images/UI/Stats_IPsec.png": {
+        "sha256": "560938ee90090d10db5ce20c1954f458c55a6d64649173b7e66afcc37d15132f"
+      },
+      "docs/source/images/UI/Stats_IPsec_History.png": {
+        "sha256": "d56da888e422f48500c3d9ddef90c8514abdc8066d584f519f7e1c3653c1a31d"
+      },
+      "docs/source/images/UI/Stats_Iface.png": {
+        "sha256": "f4fe4ee2d7d1e7a356560268a6ba09837548ae17405488529d7ac810f497a741"
+      },
+      "docs/source/images/UI/Stats_Runtime.png": {
+        "sha256": "d578f75958e9a1cf5175baeaf4fbd074bb1695968a7f600185f284900b896b0d"
+      },
+      "docs/source/images/UI/System_Admin_DNS.png": {
+        "sha256": "0001c2d6122898c1ecf146e4bfe1341fbb2e908599b9091aaab1e646840ef34d"
+      },
+      "docs/source/images/UI/System_Admin_Logs.png": {
+        "sha256": "6030fcd07cb4509b1320cb099dd8adc3a94f2f6b6a16e7af7f74d79a4bf5a811"
+      },
+      "docs/source/images/UI/System_Admin_Status.png": {
+        "sha256": "8644183ba98e13804aec0ff2c0bb2fc568ff60dd20ea1d2c4f7f9594bccee2e5"
+      },
+      "docs/source/images/UI/System_Admin_Syslog.png": {
+        "sha256": "3e6c5b363f35dc4498c7a087b493b1c396425060fab9060b3640809730f08e5c"
+      },
+      "docs/source/images/UI/System_Admin_Update.png": {
+        "sha256": "42d08fc9cdae5a8bcd8d0cfad6e891c8aeae70359a5181d1d8876e131c8ec55a"
+      },
+      "docs/source/images/UI/System_Admin_Users.png": {
+        "sha256": "4e6715bca9c91dc48f86d04807b6ea108fcf4b6bb460cd728477286c50fa8428"
+      },
+      "docs/source/images/UI/System_Health.png": {
+        "sha256": "6c0e7643c982b6cea310320f9a5327ffeba86194a26603682ee8bd25a7b82bd8"
+      },
+      "docs/source/images/UI/System_Hostname.png": {
+        "sha256": "4d061be11738f839bed294bbc9edd21e931697cdc36fc2d2796af10b1bae4110"
+      },
+      "docs/source/images/UI/System_Reboot.png": {
+        "sha256": "67b8da2b2a9979cbd0ed02de04282460e1cf9c3df7d32520dd6ab410044b8644"
+      },
+      "docs/source/images/UI/System_Report.png": {
+        "sha256": "9822ba5f56e4f10d12172ad7bcc0123de3215cfa9e78b382424623730e02cd6f"
+      },
+      "docs/source/images/UI/System_Roles.png": {
+        "sha256": "02a5b33d5958e93844ee0b4db5df975c40a9bd083848586f0ce9265181a91431"
+      },
+      "docs/source/images/UI/System_Security.png": {
+        "sha256": "7313ae09a13eca0621cb90be784f165c4f3fc1b9260db86d113554bbf68bf5e0"
+      },
+      "docs/source/images/UI/System_TLS.png": {
+        "sha256": "b7a064264d3d3fe5975ceead2775a3ea2b2f341fb78d31ef5720602b820a2c50"
+      },
+      "docs/source/images/UI/User_Settings_Appearance.png": {
+        "sha256": "a2eb714f6109a0fb3781e024b19fceb5a900f1c3346af7a72b1b7898b3b16242"
+      },
+      "docs/source/images/UI/User_Settings_Delete.png": {
+        "sha256": "2cab89a3a0e31f27553d120760469d589fb3d8456a85df3f9f2329b38d6ce23e"
+      },
+      "docs/source/images/UI/User_Settings_OTP.png": {
+        "sha256": "a357150be3be8d1cd756e208d25200936bed6a314de2485d88dee3604477feb5"
+      },
+      "docs/source/images/UI/User_Settings_Profile.png": {
+        "sha256": "75035111fb9bacd1a9f35b5a7df3b7a5af227e4e396ebde307e095b8a582023e"
+      },
+      "docs/source/images/UI/rest_api_docs.png": {
+        "sha256": "693e9a614fb9022eb99599c71bc805afa37f31cd35f1fe335896a096009bdfd1"
+      },
+      "docs/source/images/azure-vm-setup.png": {
+        "sha256": "aebf5610808b274712c32b277d14cd8c3e7f4392868ed0e3d2e652d0bb0533a7"
+      },
+      "docs/source/images/azure-vnet.png": {
+        "sha256": "cec4c2e24a04ce8bacb61bdf5c3061b2c542ff40bbbf7e1e8d6f2cbe5e3eb9f4"
+      },
+      "docs/source/images/cli-otp-qrcode.png": {
+        "sha256": "478b04376b5986d47969f123bc870b79a78669e153fb385c64a1d5075fa0a56a"
+      },
+      "docs/source/images/gateway-overview.png": {
+        "sha256": "5505de4adc8a2ca8157558d53637611374b69f5d366f3c8de5f5e2d1dd0514fd"
+      },
+      "docs/source/images/mutual_tls_error.png": {
+        "sha256": "9e2bb9056adff5a94091a05400306b79cf7079490aac528493bd99619c785d7c"
+      },
+      "docs/source/images/remote_access_topology.svg": {
+        "sha256": "b056e5d433ac363ea05d7771c52b265fe9d556403b4773819fca4e25780f690f"
+      },
+      "docs/source/images/site_to_site_topology.svg": {
+        "sha256": "eb0083222bb798bb4f443b869bf1c5b63bd1228fa83a0ba1aa2b17682f4bd9c1"
+      },
+      "docs/source/index.rst": {
+        "sha256": "57969504caf6014703abecc4850a8ead9919bb8940ac45bcbb2400e092e609f2"
+      },
+      "docs/source/ipsec.rst": {
+        "sha256": "1b2e4e1f45fff4cfe1fcbab2695c3db5db095fb1af0fd58b0e62941100cc46cb"
+      },
+      "docs/source/license.rst": {
+        "sha256": "3b59a0b67b7d686a432b0f31c6364323c84c23df59ebe80ba08a2c1c6603a70a"
+      },
+      "docs/source/licenses.txt": {
+        "sha256": "a60a48b007f061ef772a098f1b365da6a2f76a89f1b5c66aa5fdee6b90c58c44"
+      },
+      "docs/source/network.rst": {
+        "sha256": "151a5729c87bd82aa360613c7c8a9bc28eaad6cba9d0d58adbc671d6c69c6345"
+      },
+      "docs/source/openapi.json": {
+        "sha256": "384f7b14bbb722601ba6132863ca253fa0e6418189657356c7646c4df2aea8f1"
+      },
+      "docs/source/overview.rst": {
+        "sha256": "1f5017ca98c3d26a2e0b7bf89048ed2045fb6cc33da3345885ac21109055a42d"
+      },
+      "docs/source/quick_start.rst": {
+        "sha256": "af5a21cd4b5114e21bc0635780eaf6f5ec845c0f6308b3aa34f42a20bd38d636"
+      },
+      "docs/source/release_notes.rst": {
+        "sha256": "643447289cb02e65f0e183bef97caf8aef9d5fc917136ab98f23cd3194d3eacf"
+      },
+      "docs/source/remote_access.rst": {
+        "sha256": "8835353bf230b3cb9ea43aecc32bff15f09f04ab334d9cbb405bc39fc46c657a"
+      },
+      "docs/source/remote_access_clients.rst": {
+        "sha256": "9c09252813640e6ffdd1155a1fe9c45e864eb1c0ce7928fe97772ac819188e24"
+      },
+      "docs/source/security_architecture.rst": {
+        "sha256": "95f9f7b0423c649b8f2a5513da110b3330690c5ed63e67c51b6bcebe3feb78e5"
+      },
+      "docs/source/security_config.rst": {
+        "sha256": "c3e2d34ae6d7336f78d7f5001e65e57caa820e68706d64f61addca26c29d93a3"
+      },
+      "docs/source/site_to_site.rst": {
+        "sha256": "a7b766d978c5fd224f633921e0daa240bd93795b55462a7ce64d93935466fba4"
+      },
+      "docs/source/statistics.rst": {
+        "sha256": "ea5aeacdb0c01beb3e73ef5b858b075f81b9f9510657bc12475d32908a6731b1"
+      },
+      "docs/source/system_monitor.rst": {
+        "sha256": "fa4f96bfbf199c7c79bdd19511ffde62b8dfef3571b4345d0dae42cf56d94791"
+      },
+      "docs/source/troubleshooting.rst": {
+        "sha256": "ffe7330875719bee1fb2624dc0045be1684abf14df9130f60bcc3f550f44ce75"
+      },
+      "docs/source/ui_licenses.txt": {
+        "sha256": "1fdb5d5e840f30409dba1f5c6fe30be94f3de8e0680e87e1d4f8c194b5c697ce"
+      },
+      "docs/source/updates.rst": {
+        "sha256": "4713e266f996e24bcf3b7a5c5905ac635e29c944776bb95bcede1dc9d6f6c70c"
+      },
+      "docs/source/user_management.rst": {
+        "sha256": "4e6d080d1f9b3aeeedebba920e604ed5af3fc0468a2a372fbe8aae34e383d24c"
+      }
+    },
+    "REMOVED": [
+      "docs/README.md",
+      "docs/check_cert_examples.sh",
+      "docs/check_user_facing_terms.sh",
+      "docs/mk_docs_pkg.sh",
+      "docs/requirements-package.lock.txt",
+      "docs/requirements-package.txt",
+      "docs/serve_docs.sh",
+      "docs/trim_assets.py"
+    ],
+    "GENERATED": [
+      "README.md",
+      "SECURITY.md",
+      "public_sdk.json"
+    ]
+  }
+}
